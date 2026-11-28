@@ -42,7 +42,7 @@ planned, so any hardware issues are worked around in firmware and recorded in
 | Barometer | BMP280 on I2C2, address 0x76 |
 | Storage | W25Q128 SPI NOR flash on SPI2 + microSD on SDMMC1 |
 | USB | USB Type-C (FS, PA11/PA12), VBUS detect PE2 |
-| Power | LMR14030SDDA buck; VBATT PC0 (100k:33k), CURR PC1, RSSI PC5 |
+| Power | MP9943GQ-Z buck (5 V output); VBATT PC0 (100k:33k), CURR PC1, RSSI PC5 |
 | Motor outputs | M1-M10 (see `docs/pinout.md`) |
 | Servo / LED strip | PE5, PE6 / PA8 |
 | RC input | ELRS on USART1 (SERIAL2), plus spare UARTs |

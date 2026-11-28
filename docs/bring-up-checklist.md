@@ -6,8 +6,8 @@ hardware by this repository; tick items only after observing them on the board.
 
 ## 0. Before power
 
-- [ ] Inspect the board for solder bridges, especially around the MCU, buck
-      regulator, USB connector, and the 3.3 V regulator.
+- [ ] Inspect the board for solder bridges, especially around the MCU, the 5 V
+      buck (MP9943GQ-Z), USB connector, and the 3.3 V regulator.
 - [ ] Confirm the 8 MHz resonator is populated on PH0/PH1.
 - [ ] Confirm no shorts between 3V3 and GND, and between VBATT and GND.
 - [ ] Identify the SWD pads (PA13/PA14) and a ground point.
@@ -17,7 +17,7 @@ hardware by this repository; tick items only after observing them on the board.
 
 - [ ] Apply power through the current-limited supply. No USB yet.
 - [ ] Confirm input current is low (no short, no hot parts).
-- [ ] Measure the 3V3 rail and any other regulator rails.
+- [ ] Measure the 5 V buck output and the 3V3 rail.
 - [ ] Check MCU is not resetting (NRST high, no excessive current).
 - [ ] Verify the regulator does not overheat with no load.
 
