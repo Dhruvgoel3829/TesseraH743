@@ -12,6 +12,25 @@ planned, so any hardware issues are worked around in firmware and recorded in
 > build only means the firmware configuration is internally consistent -- it does
 > not mean the board works.
 
+## Board
+
+| Fabricated top | Fabricated bottom |
+|---|---|
+| ![Fabricated top](images/fabricated_top.jpg) | ![Fabricated bottom](images/fabricated_bottom.jpg) |
+
+| Top layout | Bottom layout |
+|---|---|
+| ![Top layout](images/board_2d_top.png) | ![Bottom layout](images/board_2d_bottom.png) |
+
+<details>
+<summary>Copper layers</summary>
+
+| Top copper | Inner 1 | Inner 2 | Bottom copper |
+|---|---|---|---|
+| ![Top copper](images/top_copper.png) | ![Inner 1](images/inner1_copper.png) | ![Inner 2](images/inner2_copper.png) | ![Bottom copper](images/bottom_copper.png) |
+
+</details>
+
 ## Hardware summary
 
 | Subsystem | Part / interface |
