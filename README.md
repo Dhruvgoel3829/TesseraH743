@@ -71,7 +71,7 @@ USB tolerance marginal; HSI48 + CRS is the intended fallback.
 
 ## Hardware files
 
-- [Schematic (PDF)](hardware/easyeda/FC_v1_OSD.pdf)
+- [Schematic (PDF)](hardware/easyeda/schematic.pdf)
 - [Gerbers (ZIP)](hardware/gerbers/Gerber_FC_V1_2026-11-29.zip)
 
 ## Building (ArduPilot)
