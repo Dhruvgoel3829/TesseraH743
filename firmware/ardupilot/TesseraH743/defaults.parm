@@ -1,0 +1,4 @@
+# TesseraH743 default parameters
+
+# SERIAL2 is USART1, wired to the ELRS receiver
+SERIAL2_PROTOCOL 23
