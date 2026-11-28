@@ -1,0 +1,32 @@
+# Build outputs
+build/
+*.apj
+*.abin
+*.bin
+*.hex
+*.elf
+*.map
+*.o
+*.d
+*.a
+*.pyc
+__pycache__/
+
+# ArduPilot / PX4 build trees
+firmware/**/build/
+firmware/**/Build/
+firmware/**/*.apj
+firmware/**/*.bin
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs and local scratch
+*.log
+*.tmp
