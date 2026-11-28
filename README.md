@@ -57,16 +57,22 @@ USB tolerance marginal; HSI48 + CRS is the intended fallback.
 ```
 .
 ├── README.md
-├── AGENTS.md                  agent instructions for this repo
 ├── LICENSE-HARDWARE.md        CC BY-NC-SA 4.0 (hardware files)
 ├── LICENSE-FIRMWARE.md        GPL-3.0 (firmware, derived from ArduPilot)
-├── hardware/                  EasyEDA export, schematic, gerbers, BOM, pick-and-place
+├── hardware/
+│   ├── easyeda/               EasyEDA project + schematic PDF
+│   └── gerbers/               Gerber export
 ├── firmware/
 │   ├── ardupilot/TesseraH743/ hwdef.dat, hwdef-bl.dat, defaults.parm
 │   └── px4/                   PX4 board files (later)
 ├── docs/                      pinout, bring-up checklist, errata
 └── images/
 ```
+
+## Hardware files
+
+- [Schematic (PDF)](hardware/easyeda/FC_v1_OSD.pdf)
+- [Gerbers (ZIP)](hardware/gerbers/Gerber_FC_V1_2026-11-29.zip)
 
 ## Building (ArduPilot)
 
